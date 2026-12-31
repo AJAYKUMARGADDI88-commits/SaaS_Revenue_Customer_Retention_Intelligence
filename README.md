@@ -1,81 +1,151 @@
 # SaaS Revenue & Customer Retention Intelligence
 
-## Project Overview
+**An End-to-End Business Intelligence Project using Microsoft Power BI**
 
-This project focuses on analysing a B2B SaaS subscription business using Microsoft Power BI. The objective is to understand revenue performance, customer retention, subscription behaviour, churn patterns, and customer support performance through interactive dashboards.
+## 1. Project Overview
 
-## Business Objectives
+The SaaS Revenue & Customer Retention Intelligence project focuses on analysing the business performance of a B2B SaaS subscription company. The project uses Microsoft Power BI to transform structured business data into interactive dashboards that provide insights into revenue generation, subscription performance, customer churn, retention, and customer support operations.
 
-- Analyse SaaS revenue and subscription performance.
-- Understand customer retention and churn patterns.
-- Identify differences in performance across subscription plans.
-- Analyse customer support activity and satisfaction.
-- Generate insights to support business decision-making.
+The objective is to help business stakeholders understand key performance indicators, identify potential business risks, and make data-driven decisions.
 
-## Tools & Technologies
+## 2. Business Objectives
 
-- Microsoft Power BI
-- Power Query
-- DAX
-- Data Modelling
-- CSV datasets
+- Monitor overall revenue and subscription performance.
+- Analyse active, churned, trialing, and past-due subscriptions.
+- Identify customer churn patterns across subscription plans, industries, and countries.
+- Evaluate customer support performance and satisfaction.
+- Understand invoice payment status and revenue contribution.
+- Provide actionable insights through interactive dashboards.
 
-## Dataset
+## 3. Dataset Description
 
-The project uses a structured B2B SaaS subscription dataset containing five tables:
+The project uses a synthetic B2B SaaS dataset consisting of five interconnected datasets:
 
-| Table | Records |
-|---|---:|
-| Accounts | 1,200 |
-| Users | 25,002 |
-| Subscriptions | 1,200 |
-| Invoices | 7,892 |
-| Support Tickets | 6,946 |
+| Dataset | Description |
+|---|---|
+| Accounts | Company, industry, country and account information |
+| Subscriptions | Subscription plans, status and recurring revenue |
+| Invoices | Invoice amounts and payment status |
+| Users | User-level information associated with accounts |
+| Support Tickets | Ticket categories, priorities, resolution time and satisfaction |
 
-The dataset includes account information, user details, subscription records, invoice transactions, and customer support tickets.
+## 4. Tools & Technologies
 
-**Note:** The dataset is synthetic and does not contain actual company or customer information.
+- **Microsoft Power BI:** Dashboard development and business intelligence.
+- **Power Query:** Data cleaning and transformation.
+- **DAX:** Calculated measures and business KPIs.
+- **Data Modelling:** Relationships between business datasets.
+- **CSV:** Source data format.
 
-## Project Workflow
+## 5. Project Workflow
 
-1. Imported the datasets into Power BI.
-2. Performed data preparation and cleaning using Power Query.
-3. Created relationships between the relevant tables.
-4. Developed calculations and measures using DAX.
-5. Designed interactive dashboards to analyse business performance.
-6. Used the dashboard to explore revenue, retention, churn, and support-related insights.
+1. Imported the five datasets into Power BI.
+2. Performed data preparation and transformation using Power Query.
+3. Established relationships between the datasets.
+4. Developed calculated measures and KPIs using DAX.
+5. Created interactive visualisations and dashboard pages.
+6. Analysed business performance across revenue, retention, churn and customer support.
 
-## Dashboard Pages
+## 6. Dashboard Development
 
-### 1. Executive Overview
-Provides a high-level view of SaaS business performance and key business metrics.
+The project contains three interactive dashboard pages.
 
-### 2. Retention and Churn
-Focuses on customer retention, subscription behaviour, and churn-related analysis.
+### Dashboard 1: Executive Overview
 
-### 3. Customer Support
-Analyses customer support tickets, ticket priorities, resolution patterns, and satisfaction.
+Provides a consolidated view of overall SaaS business performance.
 
-## Key Business Insights
+**Key KPIs:**
+- Total Registered Accounts: 1,200
+- Active Subscription Accounts: 864
+- Active MRR: 1M
+- Valid Invoice Amount: 11M
 
-- Smaller subscription plans show higher customer churn compared with larger plans.
-- Enterprise and Business plans contribute substantially to total billings.
-- Customer support activity and satisfaction differ between retained and churned accounts.
-- Unpaid invoices are associated with accounts experiencing payment difficulties.
-- Customer support resolution time varies according to ticket priority.
+**Visualisations include:**
+- Monthly valid invoiced amount.
+- Subscription status distribution.
+- Invoice amount by subscription plan.
+- Registered accounts by plan.
+- Average valid invoice per billed account.
+- Paid, open and uncollectible invoice amounts.
+- Top 10 accounts by invoice amount.
+- Customer distribution by industry or country.
 
-## Project Files
+### Dashboard 2: Customer Retention and Churn
 
-The repository contains the Power BI project (`.pbip`) and its associated report and semantic model files, along with the supporting project dataset archive.
+Analyses subscription churn and compares active and churned customer accounts.
 
-## How to Open the Project
+**Key KPIs:**
+- Churned Subscription Accounts: 293
+- Churned Subscription Share: 0.24
+- Churned MRR: 159K
+- Past Due Subscription Accounts: 30
+
+**Visualisations include:**
+- Churn share by subscription plan.
+- Churn share by industry and country.
+- Subscription status distribution.
+- Active versus churned account comparison.
+- Signup cohort churn analysis.
+- Account-level drill-through analysis.
+
+### Dashboard 3: Customer Support Intelligence
+
+Evaluates customer support operations, ticket distribution, resolution efficiency and satisfaction.
+
+**Key KPIs:**
+- Support Ticket Count: 6,946
+- Average Satisfaction Score: 4.02
+- Median Resolution Hours: 38
+- Unresolved Tickets: 123
+
+**Visualisations include:**
+- Support tickets by category.
+- Ticket priority distribution.
+- Median resolution time by priority.
+- Satisfaction score distribution.
+- Median resolution time by subscription status.
+- Average satisfaction by subscription status.
+
+## 7. Key Business Observations
+
+- Enterprise and Business plans contribute approximately 80.7% of valid invoice amounts while representing 23.6% of accounts.
+- The top 10 accounts contribute approximately 28.3% of the selected valid invoice amount.
+- Starter and Growth plans show higher churn shares than Business and Enterprise plans.
+- Customer support tickets are concentrated in categories such as Integrations and Bug Reports.
+- The overall average customer satisfaction score is 4.02 out of 5.
+- There are 123 unresolved support tickets, indicating an opportunity to improve support follow-up.
+
+## 8. Business Recommendations
+
+- Focus retention initiatives on subscription plans with higher churn shares.
+- Monitor high-value accounts to reduce revenue concentration risks.
+- Investigate recurring support issues in high-volume ticket categories.
+- Improve resolution processes for tickets with longer resolution times.
+- Monitor past-due subscriptions and unpaid invoices to reduce potential revenue loss.
+
+## 9. Project Deliverables
+
+- Power BI project file (.pbip).
+- Power BI report and semantic model.
+- Supporting source datasets.
+- Interactive dashboards covering executive performance, retention and churn, and customer support.
+
+## 10. How to Access the Project
 
 1. Download the project ZIP from this repository.
 2. Extract the ZIP file.
 3. Open the `.pbip` file using Microsoft Power BI Desktop.
-4. If required, reconnect the data sources to the extracted CSV files.
-5. Refresh the data to view the report.
+4. Reconnect the source datasets if Power BI requests updated file locations.
+5. Refresh the data to explore the interactive dashboards.
 
-## Conclusion
+## 11. Conclusion
 
-This project demonstrates the use of Power BI for analysing SaaS revenue, subscription performance, customer retention, churn, and support operations. It converts structured business data into interactive dashboards and actionable business insights.
+This project demonstrates how Power BI can be used to analyse SaaS business performance by combining revenue, subscription, customer retention and support data into a unified business intelligence solution.
+
+The dashboards enable stakeholders to monitor important business metrics, identify operational challenges and make informed decisions using data-driven insights.
+
+---
+
+**Project Domain:** SaaS Business Intelligence & Analytics  
+**Primary Tool:** Microsoft Power BI  
+**Project Type:** Data Analytics Capstone Project
